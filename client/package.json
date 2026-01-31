@@ -1,0 +1,26 @@
+{
+  "name": "package.json",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mdi/font": "^7.4.47",
+    "axios": "^1.7.2",
+    "sass-loader": "^10.5.2",
+    "sweetalert2": "^11.12.3",
+    "swiper": "^11.1.9",
+    "vue": "^3.2.25",
+    "vue-router": "^4.0.12",
+    "vue3-carousel": "^0.3.3",
+    "vuetify": "^3.6.13-3.7.0-beta.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^2.2.0",
+    "sass": "^1.77.8",
+    "vite": "^2.8.0"
+  }
+}
